@@ -2,7 +2,7 @@
 
 Advertise your fork here (the edit button should be on top right)
 
-Forking "at will" may not be the best solution anymore. @toupeira's proposition below was accepted, so that some people now have access to the projecthamster repository. See [Discussion: Maintenance of Project Hamster](https://github.com/projecthamster/hamster/pull/181) -- [nchachereau](https://github.com/nchachereau) Nov 15 2014
+Note: *Forking "at will" may not be the best solution anymore.* @toupeira's proposition below was accepted, so that some people now have access to the projecthamster repository. See [Discussion: Maintenance of Project Hamster](https://github.com/projecthamster/hamster/pull/181) -- [nchachereau](https://github.com/nchachereau) Nov 15 2014
 
 ***
 
