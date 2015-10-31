@@ -12,7 +12,7 @@ I recomend putting some major work into refactoring this. As quite a bit of func
 My suggestion would be the following:
 * leave db.db.Storage() as it is.
 * Refactor db.storage.Storage() into a proper controler-class for what may be called 'hamsterlib'. That is a package that provides all the actual timetracking functionality in terms of parsing, validation, and CRUD of persistent data. Part of that refactoring could be to not directly work towards a specific storage-implementation (like db.db.Storage) but to provide a more storage-implementation agnostic solution that would allow for an easy and plugable way to change the storage-backend at a later time.
-* Refactor hamster-service so just include and delegate to formentioned Controler  class, handle return feedback and provide a dbus interface.
+* Refactor hamster-service so just include and delegate to formentioned Controler  class, handle return feedback and provide a dbus interface. Maybe, by beeing very gentle here, we can keep compatibility to any dbus-using frontend. If not, its a huge warning sign for questionable code seperation anyway.
 * Put anything that is on the front end: cli-client, gtk-client etc. into a dedicated packacke. there is no real reason why it should blurr dependencies and package struckture (imho).
 
 As a consequence 'hamsterlib' and 'hamster-service' can and should be packaged seperatly, where 'hamsterlib' would be a dependency for 'hamster-service'.
