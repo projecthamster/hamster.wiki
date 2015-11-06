@@ -27,3 +27,7 @@ Currently, the repositories /src-tree contains at least the following components
 * This is propably the biggest culprit to the messy state of the module. Parts or it are spread around most of the source-tree
 * main entry point hamster.lib.preferences. From there Controler() seems to be in charge of managing the GTK bit whiles, RuntimeStorage functions as an interface to the dbus-client. 
 * Main entry/start-point is not even clear, it almost seems that individual windows just inherit from Controler to create a ad-hoc session
+
+# Versioning
+
+As part of our efforts to transition to GTK3 we upgraded a new [major release](https://github.com/projecthamster/hamster/releases/tag/v2.0-rc1) version (2)
