@@ -9,6 +9,11 @@
 * Submit a Pull Request with your branch
 * That's it!
 
+# Review Code
+* If you feel somewhat competent with python but don't want to commit to write code yourself, we could still use a hand having you review our PRs.
+* No amount of testing and linting is a substitute for another set of eyes going over our code.
+* If you are game, please get in touch and we will either let you know if there is a new PR or you just use githubs watch function.
+
 # Translate 
 
 [TODO]
