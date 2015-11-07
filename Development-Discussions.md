@@ -4,6 +4,7 @@ This page is to *document* relevant development/design decisions. Actual [discus
 
 ## Open questions, things that need clarification
 * Are category names unique?
+* Aren't category-names unique? Why not make them PK?
 
 
 ## State of affairs
