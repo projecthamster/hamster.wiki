@@ -18,6 +18,7 @@ This page aims to collect those and prepare them in a consistent way so we can i
 * int
 #### search name
 * varchar2
+
 ## Activities
 ### id
 * int (PK)
