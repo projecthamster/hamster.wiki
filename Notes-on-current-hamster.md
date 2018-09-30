@@ -4,9 +4,9 @@ Currently, the repositories /src-tree contains at least the following components
 
 ## Storage-Backend
 * storage/db.py contains custom, hand-build SQL queries to take care of storing our data
-* however, there is also a good chunk of (almost non documented) logic hidden in between (prime example: '__solve_overlaps')
+* however, there is also a good chunk of (almost non documented) logic hidden in between (prime example: `__solve_overlaps`)
 * storage/storage.py provides some basic controler like functionality 
-* Both rely in hamster.lib.__init__.Fact() for most of the fact-parsing that turns what we call 'raw_fact'-strings (fact-properies encoded in a specific string) into a Fact object. This seems to be one of the few instances we actually try to harness benefits of OOP
+* Both rely in `hamster.lib.__init__.Fact()` for most of the fact-parsing that turns what we call 'raw_fact'-strings (fact-properies encoded in a specific string) into a Fact object. This seems to be one of the few instances we actually try to harness benefits of OOP
 
 
 ## dbus-service
