@@ -16,3 +16,8 @@ Update: it works fine in [backports](http://backports.debian.org/Instructions/) 
 Would also be willing to do some basic maintenance work since I use it pretty much every day. Maybe we can get access to the projecthamster repository instead of having "unofficial" forks?  
 -- [toupeira](https://github.com/toupeira) Sep 2 2014
 
+***
+
+[Here](https://github.com/ederag/hamster) is a continuation of the 2.0 development (master branch).
+This fork is described in [PR #363](https://github.com/projecthamster/hamster/pull/363).  
+-- [ederag](https://github.com/ederag) Sep 30 2018
