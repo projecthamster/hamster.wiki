@@ -4,12 +4,6 @@
 
 ***
 
-[Here](https://github.com/ederag/hamster) is a continuation of the 2.0 development (master branch).
-This fork is described in [PR #363](https://github.com/projecthamster/hamster/pull/363).  
--- [ederag](https://github.com/ederag) Sep 30 2018
-
-***
-
 
 Note: *Forking "at will" may not be the best solution anymore.* @toupeira's proposition below was accepted, so that some people now have access to the projecthamster repository. See [Discussion: Maintenance of Project Hamster](https://github.com/projecthamster/hamster/pull/181) -- [nchachereau](https://github.com/nchachereau) Nov 15 2014
 
