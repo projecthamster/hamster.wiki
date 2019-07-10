@@ -44,6 +44,11 @@ Now restart your panels/docks and you should be able to add Hamster!
 `sudo apt-get install gnome-doc-utils xlstproc docbook-utils yelp`
 Hmm, still not working. Oh well. See sources [here](https://github.com/projecthamster/hamster/tree/master/help/C) or a provisional online version [here](https://geraldjansen.github.io/hamster-doc/).
 
-2. Note from @pwhipp [here](https://github.com/projecthamster/hamster/issues/356#issuecomment-509799293):
+2. Note from @sliwowitz [here](https://github.com/projecthamster/hamster/issues/369#issuecomment-493931955):
+   > On Ubuntu 19.04, there is no python-gconf (or python3-gconf) package in the repos anymore. I was able to run hamster with this combination:
+
+    `sudo apt-get install gettext intltool gconf2 gir1.2-gconf-2.0 python3-gi-cairo python3-dbus python3-xdg`
+
+3. Note from @pwhipp [here](https://github.com/projecthamster/hamster/issues/356#issuecomment-509799293):
    > ... when you do the configure step make sure that everything is found. You may also need glib-genmarshal, 
       libglib2.0-dev, libdbus-glib-1-dev, docbook-utils, gnome-doc-utils, xsltproc.
