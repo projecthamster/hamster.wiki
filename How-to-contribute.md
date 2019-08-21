@@ -58,6 +58,15 @@ linked to the upstream (main project, read-only) repository.
   git fetch --all
   git checkout pr/421
   ```
+* After testing, your local pr/421 branch can be deleted:
+  ```bash
+  git checkout master && git branch -D pr/421
+  ```
+  which can also be most easily done from the graphical interface for the git history:
+  ```bash
+  # --all to get all branches
+  gitk --all
+  ```
 
 ## Contribute code
 
