@@ -43,11 +43,17 @@ linked to the upstream (main project, read-only) repository.
  
    `git remote -v` displays `fetch` and `push` lines both for `origin` and `upstream`.
 
-* In the fork clone directory, edit `.git/config`, adding the line (found in the [git book](https://git-scm.com/book/en/v2/GitHub-Maintaining-a-Project))
-  ```  
-  fetch = +refs/pull/*/head:refs/remotes/origin/pr/*
+* It is then possible to checkout a specific pull request, e.g. PR #421 (replace with the relevant PR number) with
+  ```bash
+  git fetch upstream pull/421/head && git checkout pr/421
   ```
-  It is then possible to try out PR 421 (replace by the relevant PR number) with
+
+  This process can be simplified.
+  In the fork clone directory, edit `.git/config`, adding the line (adapted from the [git book](https://git-scm.com/book/en/v2/GitHub-Maintaining-a-Project))
+  ```  
+  fetch = +refs/pull/*/head:refs/remotes/upstream/pr/*
+  ```
+  Then to try out PR #421 (replace with the relevant PR number),
   ```
   git fetch --all
   git checkout pr/421
