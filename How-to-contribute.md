@@ -24,6 +24,7 @@ At the bottom of the pull request, look for a line similar to
 > Add more commits by pushing to the **waf-update** branch on **ederag/hamster**.
 
 to try out this pull request, the one-shot solution ([thanks Gerald](https://github.com/projecthamster/hamster/pull/421#issuecomment-520136033) !) is
+(replace `waf-update` with the relevant branch name)
 ```bash
 # clone the waf-update branch of ederag/hamster, into the hamster-waf-update directory.
 git clone --branch=waf-update git@github.com:ederag/hamster.git hamster-waf-update
