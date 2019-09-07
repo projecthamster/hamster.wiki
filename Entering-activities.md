@@ -13,7 +13,7 @@ This proposal also aims to provide reasonable consistency with current practice 
 
 **Raw input format for activities**
 
-[start_time [end_time]] activity name[@category[, description] [#tag1] ... [#tagn]]
+`[start_time [end_time]] activity name[@category[, description] [#tag1] ... [#tagn]]`
 
 **Start_time or end_time options:**
 
