@@ -3,7 +3,7 @@
 
 **Draft proposal - 2019-09-07**
 
-This is a proposal for revising the parsing of raw fact strings. For discussion see issue #438.
+This is a proposal for revising the parsing of raw fact strings. For discussion see issue [#438](https://github.com/projecthamster/hamster/issues/438).
 
 The aim is to provide uniform parsing of input data from the CLI and the GUI "Add activity" and "Edit activity" widgets [as well as the Gnome shell plugin ???].
 
@@ -46,4 +46,4 @@ This proposal also aims to provide reasonable consistency with current practice 
 
 6. When no start time is specified, an existing ongoing task is stopped and a new ongoing task is created starting at the current local time.
 
-7. For maximum flexibility in data entry, creation of both past and future activities is allowed. Creation of overlapping activities is described on the Help page "Splitting activities" and is currently under review (see #396).
+7. For maximum flexibility in data entry, creation of both past and future activities is allowed. Creation of overlapping activities is described on the Help page "Splitting activities" and is currently under review (see [#396](https://github.com/projecthamster/hamster/issues/396)).
