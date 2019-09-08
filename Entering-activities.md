@@ -41,13 +41,13 @@ or just `time` which is assigned to the current hamster day.
 
 2. `-n[n[n]]` - minutes in the past (range -1 to -999)
 
-    from `now` for both `start time` and `end time`.
+    from `now` for both `start` and `end`.
 
 3. *planned, not implemented yet*.
 
    `+n[n[n]]` - minutes later
 
-   from `now` for `start time`, and from `start time` for `end time`.
+   from `now` for `start`, and from `start` for `end`.
 
 **Guidelines**
 
