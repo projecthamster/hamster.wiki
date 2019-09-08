@@ -17,7 +17,7 @@ Setting day-start to 00:00 would make `hamster day` and `calendar day` coincide.
 
 The parser magic is space separated.
 
-`[start [end]] activity name[@category][, description] [#tag1] ... [#tagn]]`
+`[start [end]] activity name[@category][, description] [#tag1] ... [#tagn]`
 
 #### Start or end options
 
