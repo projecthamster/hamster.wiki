@@ -3,6 +3,8 @@
 
 See https://github.com/projecthamster/hamster/issues/340#issuecomment-324387786
 
+You may also like to try `htool` from https://github.com/GeraldJansen/hamster-tool/.
+
 ### Creating a dummy hamster.db for demo/testing
 
 Original request [here](https://github.com/projecthamster/hamster/issues/329). You can easily create one as follows:
