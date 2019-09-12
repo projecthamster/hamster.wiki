@@ -24,6 +24,16 @@ cp ~/bu-hamster.db ~/.local/share/hamster-applet/hamster.db
 ```
 Of course, to do more testing/demonstration, you'd need to put the dummy-hamster.db back as ~/.local/share/hamster-applet/hamster.db, which is a real bother. You could automate this with scripts,  softlinks etc.. However, it would probably be best to have a separate environment for testing/demo, say a dedicated userid or a separate virtual environment. 
 
+To automate the creation of test cases with recent dates, one can create -nnn/+nnn relative timestamps in a bash script, as in the following example:
+```
+# function for relative timestamp (arg -nnn or +nnn minutes)
+function rts() { echo $(date +%Y-%m-%d\ %H:%M -d"$1 minutes"); }
+# test of embedded activities 
+hamster track 'outer activity@test, testing embedded activies #dev' $(rts -60) $(rts -10)
+hamster track 'inner activity@test #dev' $(rts -60) $(rts -30)
+hamster track 'test@ABC/Cooker' $(rts +0) $(rts +30)
+...
+```
 
 ### Getting/setting preferences from the command line
 ```
