@@ -21,9 +21,9 @@ mv hamster.db ~/.local/share/hamster-applet/hamster.db
 # save the dummy DB and restore your backup copy
 cp ~/.local/share/hamster-applet/hamster.db ~/dummy-hamster.db
 cp ~/bu-hamster.db ~/.local/share/hamster-applet/hamster.db
-
-Of course, to do more testing/demonstration, you'd need to put the dummy-hamster.db back as ~/.local/share/hamster-applet/hamster.db, which is a real bother. You could automate this with scripts,  softlinks etc.. However, it would probably be best to have a separate environment for testing/demo, say a dedicated userid or a separate virtual environment. 
 ```
+Of course, to do more testing/demonstration, you'd need to put the dummy-hamster.db back as ~/.local/share/hamster-applet/hamster.db, which is a real bother. You could automate this with scripts,  softlinks etc.. However, it would probably be best to have a separate environment for testing/demo, say a dedicated userid or a separate virtual environment. 
+
 
 ### Getting/setting preferences from the command line
 ```
