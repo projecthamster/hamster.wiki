@@ -12,7 +12,7 @@ Original request [here](https://github.com/projecthamster/hamster/issues/329). T
 # make a backup copy of your current DB 
 cp ~/.local/share/hamster-applet/hamster.db ~/bu-hamster.db
 
-# download empty temple hamster.db and replace your live DB
+# download empty template hamster.db and replace your live DB
 wget https://github.com/projecthamster/hamster/tree/master/data/hamster.db
 mv hamster.db ~/.local/share/hamster-applet/hamster.db
 
