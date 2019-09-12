@@ -9,7 +9,7 @@ You may also like to try `htool` from https://github.com/GeraldJansen/hamster-to
 
 Original request [here](https://github.com/projecthamster/hamster/issues/329). Taking advantage of the fact that the hamster DB can be swapped "live", you can easily create one as follows:
 ```
-# make a backup copy of your current DB and replace it with the empty
+# make a backup copy of your current DB 
 cp ~/.local/share/hamster-applet/hamster.db ~/bu-hamster.db
 
 # download empty temple hamster.db and replace your live DB
