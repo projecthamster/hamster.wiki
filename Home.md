@@ -10,6 +10,6 @@ Hamster is time tracking for individuals. It helps you to keep track of how much
 - Data export in text, xml and tsv formats
 
 ### Screenshots
-<img src="http://dekoppel.eu/hamster/hamster-overview1.png" width="400">
-<img src="http://dekoppel.eu/hamster/hamster-overview2.png" width="400">
+<img src="http://dekoppel.eu/hamster/hamster-overview1.png" width="500">
+<img src="http://dekoppel.eu/hamster/hamster-overview2.png" width="500">
 
