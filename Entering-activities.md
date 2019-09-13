@@ -1,5 +1,8 @@
-## aka: Fact parsing
+## User help
 
+For current usage suggestions, users should consult the localized page "How to track time" from the Help menu of the application (or a static copy [here](https://geraldjansen.github.io/hamster-doc/)).
+
+## Proposal for revised fact parsing
 
 **Draft proposal - 2019-09-07**
 
