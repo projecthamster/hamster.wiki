@@ -11,6 +11,7 @@ Hamster is time tracking for individuals. It helps you to keep track of how much
 
 ### Screenshots
 <img src="http://dekoppel.eu/hamster/hamster-overview1.png" width="500">
+<img src="http://dekoppel.eu/hamster/hamster-edit.png" width="450">
 <img src="http://dekoppel.eu/hamster/hamster-overview2.png" width="500">
-<img src="http://dekoppel.eu/hamster/hamster-edit.png" width="500">
+
 
