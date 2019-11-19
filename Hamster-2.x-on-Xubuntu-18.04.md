@@ -1,6 +1,6 @@
 # Installation
 
-Update 2019-08-31: These instructions are deprecated as of the WAF update(PR #421) in the master branch on 2019-08-25. Since then one can follow the main README instructions. 
+**Update 2019-08-31: These instructions are deprecated as of the WAF update(PR #421) in the master branch on 2019-08-25. Since then one can follow the main README instructions.**
 
 Disclaimer: These instructions have (only!) been tested in a freshly installed copy of Xubuntu 18.04. They should work on other recent (>= 2018?) Debian based distributions with default Python 2.7 and default Python3 >= 3.6.
 
