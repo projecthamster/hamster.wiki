@@ -10,19 +10,20 @@ You may also like to try `htool` from https://github.com/GeraldJansen/hamster-to
 Original request [here](https://github.com/projecthamster/hamster/issues/329). Taking advantage of the fact that the hamster DB can be swapped "live", you can easily create one as follows:
 ```
 # make a backup copy of your current DB 
-cp ~/.local/share/hamster-applet/hamster.db ~/bu-hamster.db
+DBDIR=~/.local/share/hamster # or hamster-applet for older versions
+cp $DBDIR/hamster.db ~/bu-hamster.db
 
 # download empty template hamster.db and replace your live DB
 wget https://github.com/projecthamster/hamster/tree/master/data/hamster.db
-mv hamster.db ~/.local/share/hamster-applet/hamster.db
+mv hamster.db $DBDIR
 
 # add activities, test, etc.
 
 # save the dummy DB and restore your backup copy
-cp ~/.local/share/hamster-applet/hamster.db ~/dummy-hamster.db
-cp ~/bu-hamster.db ~/.local/share/hamster-applet/hamster.db
+cp $DBDIR/hamster.db ~/dummy-hamster.db
+cp ~/bu-hamster.db $DBDIR
 ```
-Of course, to do more testing/demonstration, you'd need to put the dummy-hamster.db back as ~/.local/share/hamster-applet/hamster.db, which is a real bother. You could automate this with scripts,  softlinks etc.. However, it would probably be best to have a separate environment for testing/demo, say a dedicated userid or a separate virtual environment. 
+Of course, to do more testing/demonstration, you'd need to put the dummy-hamster.db back as $DBDIR/hamster.db, which is a real bother. You could automate this with scripts,  softlinks etc.. However, it would probably be best to have a separate environment for testing/demo, say a dedicated userid or a separate virtual environment. 
 
 To automate the **creation of test cases** with recent dates, one can create -nnn/+nnn relative timestamps in a bash script, as in the following example:
 ```
