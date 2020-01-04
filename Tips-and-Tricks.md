@@ -1,3 +1,8 @@
+### Troubleshooting
+
+Make sure there is no mismatch between the running services and the launched hamster:
+remember to [kill the hamster daemons](https://github.com/projecthamster/hamster#kill-hamster-daemons)
+when version changes.
 
 ### Merging two hamster.db files 
 
