@@ -9,11 +9,9 @@ Hamster is time tracking for individuals. It helps you to keep track of how much
 - Generation of html reports (can be customized)
 - Data export in text, xml and tsv formats
 
-A static copy of the user documentation is online [here](https://geraldjansen.github.io/hamster-doc/).
-
 ### Screenshots
-<img src="http://dekoppel.eu/hamster/hamster-overview1.png" width="500">
+<img src="https://github.com/projecthamster/hamster/blob/master/screenshot.png" width="500">
 <img src="http://dekoppel.eu/hamster/hamster-edit.png" width="450">
-<img src="http://dekoppel.eu/hamster/hamster-overview2.png" width="500">
+<img src="https://github.com/projecthamster/hamster/blob/master/data/screenshots/overview2.png" width="500">
 
 
