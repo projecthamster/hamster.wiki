@@ -1,6 +1,8 @@
+**Warning**: This page may be "out of date" w.r.t. parsing changes actually implemented for v3.0. Perhaps this page should be deleted. 
+
 ## User help
 
-For current usage suggestions, users should consult the localized page "How to track time" and "Input" from the Help menu of the application (or a static copy [here](https://geraldjansen.github.io/hamster-doc/)).
+For current usage suggestions, users should consult the localized page "How to track time" and "Input" from the Help menu of the application.
 
 ## Proposal for revised fact parsing
 
