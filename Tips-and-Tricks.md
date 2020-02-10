@@ -4,6 +4,26 @@ Make sure there is no mismatch between the running services and the launched ham
 remember to [kill the hamster daemons](https://github.com/projecthamster/hamster#kill-hamster-daemons)
 when version changes.
 
+Make sure there are no remnants of a previous installation (see below)
+
+### Uninstall
+
+To undo the last install, just
+```bash
+sudo ./waf uninstall
+```
+Otherwise, need to find out which files have been installed.
+This can be tricky, as one should remember the exact version (commit sha or tag)
+and which options have been passed (usually none).  
+At some point the `--prefix=/usr` was recommended, and there are often unwanted installs with `--prefix=/usr/local`.  
+Available tags can be listed by `git tag`.
+```bash
+git checkout <commit sha or tag>
+./waf configure <options>
+sudo ./waf uninstall
+```
+Afterwards `find /usr -iname hamster` should only list unrelated files (if any). Note the case-insensitive search `iname` because to comply with freedesktop specifications some files are camel-cased now.
+
 ### Merging two hamster.db files 
 
 See https://github.com/projecthamster/hamster/issues/340#issuecomment-324387786
