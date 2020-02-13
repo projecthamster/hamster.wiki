@@ -8,7 +8,9 @@ Make sure there are no remnants of a previous installation (see below)
 
 ### Uninstall
 
-To undo the last install, just
+If the installation was done through the distribution *package manager*, just use it again.
+
+To undo the last install done with `waf`, just
 ```bash
 sudo ./waf uninstall
 ```
