@@ -26,6 +26,12 @@ sudo ./waf uninstall
 ```
 Afterwards `find /usr -iname hamster` should only list unrelated files (if any). Note the case-insensitive search `iname` because to comply with freedesktop specifications some files are camel-cased now.
 
+##### Known unrelated files
+This project *never* installed anything under `/usr/share/vim/`, the files under this directory are unrelated.  
+`/usr/share/vim/vim80/syntax/hamster.vim` is reassuring:
+> Description: Hamster Classic
+ Hamster is a local server for news and mail. *It's a windows-32-bit-program*.
+
 ### Merging two hamster.db files 
 
 See https://github.com/projecthamster/hamster/issues/340#issuecomment-324387786
