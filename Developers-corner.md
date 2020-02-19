@@ -27,3 +27,24 @@ Currently, the repositories /src-tree contains at least the following components
 * "*Main entry/start-point is not even clear, it almost seems that individual windows just inherit from Controler to create a ad-hoc session.*"  
 Indeed, that was the old way of doing these things.
 The `dialogs` in configuration.py should be removed soon, since now we use `GtkApplication` to ensure the unicity of dialogs.
+
+# Procedures
+
+## Waf update
+
+```bash
+# replace `~/share/prog` with the place where you want the waf repository
+cd ~/share/prog
+git clone https://gitlab.com/ita1024/waf.git
+./waf-light configure build
+```
+```bash
+# in the hamster root directory
+rm waf
+rm -rf wafadmin
+~/share/prog/waf/waf-light --make-waf
+```
+Strip the waf footer; as [debian chokes on it](https://github.com/projecthamster/hamster/issues/252#issuecomment-587847269). From https://wiki.debian.org/UnpackWaf:
+```bash
+sed -i '/^#==>$/,$d' waf
+```
