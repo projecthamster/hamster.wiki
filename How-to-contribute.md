@@ -69,7 +69,10 @@ linked to the upstream (main project, read-only) repository.
   gitk --all
   ```
 
-## Contribute code
+# Contribute code
+
+Hacks can be valuable to show the origin of an issue, or pave the way to a solution,
+but the goal is also to clarify the code, and improve maintainability in the long run.
 
 * Before any change, it is good practice to issue
   ```bash
