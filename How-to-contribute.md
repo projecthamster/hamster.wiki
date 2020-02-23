@@ -11,7 +11,8 @@
   You might just have the knowledge needed to overcome a difficulty.
 
 # Test
-Feedback on pending [pull requests](https://github.com/projecthamster/hamster/pulls) is precious !
+Feedback on pending [pull requests](https://github.com/projecthamster/hamster/pulls) is precious !  
+If you feel like helping out, but do not have too much time, this would be a great place to start.
 
 Contributing for the first time can be a bit intimidating. But it is worth it !
 
@@ -71,7 +72,7 @@ linked to the upstream (main project, read-only) repository.
 
 # Contribute code
 
-Hacks can be valuable to show the origin of an issue, or pave the way to a solution,
+Hacks can be valuable to show the origin of an issue, or pave the way to a solution,  
 but the goal is also to clarify the code, and improve maintainability in the long run.
 
 * Before any change, it is good practice to issue
@@ -98,13 +99,27 @@ but the goal is also to clarify the code, and improve maintainability in the lon
 [TODO]
 
 # Document
-* Hamsters documentation is in a rather bad state. We do need technical documentation just as much as user facing help texts.
-* If you feel like helping out, but don't want/can't commit too heavily timewise, this would be a great place to start.
+* Documentation is important, technical just as much as user facing help.
 
 ## User-facing help texts.
-* For the time beeing, just use this wiki with to store your contributions. Please make sure to specify where you feel this should be displayed.
+* The main help system is in the [help/C/](https://github.com/projecthamster/hamster/tree/0591fac5867ae77c869369e0da01f77b9fbae9b0/help/C) folder.  
+After a new modification, the result can be quickly seen with `yelp help/C/index.page` for instance.  
+`yelp` stays alive a while longer after quiting; just `Ctrl-C` to return to the prompt instantly.
+
+Note: if someone has the skill and dedication, it would be wonderful to upload an [html version](https://github.com/projecthamster/hamster/issues/416#issuecomment-500431562).  
+Please follow-up in a new issue, linking to [#416](https://github.com/projecthamster/hamster/issues/416).
 
 ## Technical documentation
-* Currently the backend-code is under heavy refactoring. Although it could generaly greatly profit from doc-strings it most likly would be a waste of anybodys time at this point.
-* However, hamster-cli and all frontend related code (hamster-GTK) most certainly could benefit from cleaned up sphinx compatible rst-docstring that may even feature the occasional [:param:](http://sphinx-doc.org/domains.html#info-field-lists).
-* Don't be disheartened, every docstring helps lets tackle one at a time!
+
+There is no documentation system yet, no expressed API either,  
+as focus is on cleaning up code and improving the user experience.  
+
+But docstrings and comments improvements are an integral part of the cleaning.  
+If in doubt, use [this style guide](https://google.github.io/styleguide/pyguide.html#38-comments-and-docstrings).
+
+Please keep in mind that docstrings also are carefully reviewed, which takes time and effort, even for almost perfect writing (we all have different ways to express things).  
+So despite the importance, it would be great to address in priority the docstrings or comments that you missed the most while trying to understand the code.  
+> Note: if not fully sure of a writing, please add a review comment on your own PR, so we can either confirm or better explain that part, rather than spend time trying to figure out what you were meaning.  
+Also sometimes it could be equally useful to file an issue and ask for clarification.  
+Please try to be precise and give enough context. Just "I don't understand AddFact in client.py" would not help much :slightly_smiling_face:.
+```
