@@ -1,5 +1,5 @@
 # Send in bug reports, feature request, comments
-* [Check](https://github.com/projecthamster/hamster/issues) if a relevant issue already exists
+* [Check](https://github.com/projecthamster/hamster/issues?utf8=%E2%9C%93&q=is%3Aissue) if a relevant issue already exists (including closed ones)
 * If not, please feel encouraged to [let us know](https://github.com/projecthamster/hamster/issues/new) :)
   
   Please state the version you are using.
