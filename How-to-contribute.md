@@ -89,6 +89,15 @@ but the goal is also to clarify the code, and improve maintainability in the lon
 * Submit a Pull Request with your branch
 * That's it!
 
+For people who want to improve their skills in legacy programming, [The Legacy Code Programmer's Toolbox](https://leanpub.com/legacycode) by Jonathan Boccara is easy to read and full of good advices.
+The "key takeaways" found in the first chapter are so spot-on !
+
+>• Suspect that writing the code you’re reading must have been harder than it looks.  
+• Realize that code difficult to read is not the work of one evil character.  
+• Avoid complaining if you don’t intend to improve the code.  
+• Take ownership of the part of the codebase you’re working on.  
+
+
 # Review Code
 * If you feel somewhat competent with python but don't want to commit to write code yourself, we could still use a hand having you review our PRs.
 * No amount of testing and linting is a substitute for another set of eyes going over our code.
