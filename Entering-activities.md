@@ -1,5 +1,7 @@
 **Warning**: This page may be "out of date" w.r.t. parsing changes actually implemented for v3.0. Perhaps this page should be deleted. 
 
+v3.0 requires a double comma `,,` to start a description (see [#482](https://github.com/projecthamster/hamster/pull/482)).
+
 ## User help
 
 For current usage suggestions, users should consult the localized page "How to track time" and "Input" from the Help menu of the application.
