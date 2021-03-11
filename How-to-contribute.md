@@ -24,15 +24,21 @@ At the bottom of the pull request, look for a line similar to
 
 > Add more commits by pushing to the **waf-update** branch on **ederag/hamster**.
 
-to try out this pull request, the one-shot solution ([thanks Gerald](https://github.com/projecthamster/hamster/pull/421#issuecomment-520136033) !) is  
+to try out this pull request without any install, the one-shot solution ([thanks Gerald](https://github.com/projecthamster/hamster/pull/421#issuecomment-520136033) !) is  
 *[replace `waf-update` with the relevant branch name and `ederag/hamster` with the relevant repo]*
 ```bash
 # clone the waf-update branch of ederag/hamster, into the hamster-waf-update directory.
-git clone --branch=waf-update git@github.com:ederag/hamster.git hamster-waf-update
+git clone --branch=waf-update https://github.com/ederag/hamster.git hamster-waf-update
 # go to the newly created directory, holding the PR version
 cd hamster-waf-update
+./waf configure build
 ```
-Then follow these [instructions](https://github.com/projecthamster/hamster#trying-the-development-version).
+Then in three separate terminals (to see well separated log messages, otherwise just append an `&` to each line)
+```
+GSETTINGS_SCHEMA_DIR=build/data python3 src/hamster-service.py --log=INFO
+GSETTINGS_SCHEMA_DIR=build/data python3 src/hamster-windows-service.py --log=INFO
+GSETTINGS_SCHEMA_DIR=build/data python3 src/hamster-cli.py
+```
 
 Of course creating a new directory to try out any new modification can become tedious;
 it is possible to create a local clone of a fork, 
