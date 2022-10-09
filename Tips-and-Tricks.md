@@ -68,3 +68,24 @@ hamster track 'inner activity@test #dev' $(rts -60) $(rts -30)
 hamster track 'test@ABC/Cooker' $(rts +0) $(rts +30)
 ...
 ```
+### Pruning old and unused data
+
+Backup your active hamster.db file and kill hamster daemons as described in the README. Enter the SQL statements below one by one, using `sqlite3 $DBDIR/hamster.db` or `sqlitebrowser $DBDIR/hamster.db`, where DBDIR=~/.local/share/hamster/hamster.db for example.
+```
+select count(*) from facts where start_time < '2020-01-01';
+delete from facts where start_time < '2020-01-01';
+
+select count(*) from fact_tags where fact_id not in (select id from facts);
+delete from fact_tags where fact_id not in (select id from facts);
+
+delete from tags where id not in (select tag_id from fact_tags);
+
+select count(*) from activities where id not in (select distinct activity_id from facts);
+delete from activities where id not in (select distinct activity_id from facts);
+
+select count(*) from categories where id not in (select distinct category_id from activities);
+delete from categories where id not in (select distinct category_id from activities);
+```
+
+
+
