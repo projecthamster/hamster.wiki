@@ -86,6 +86,13 @@ delete from activities where id not in (select distinct activity_id from facts);
 select count(*) from categories where id not in (select distinct category_id from activities);
 delete from categories where id not in (select distinct category_id from activities);
 ```
+### Finding old unterminated activities
+
+Thanks to @aquaherd (https://github.com/projecthamster/hamster/issues/689#issuecomment-1604571930):
+
+Finding open ended or uncategorized facts is as easy as:
+
+`hamster list 2013-01-01 2024-01-01 | grep '|    '`
 
 
 
