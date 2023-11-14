@@ -11,7 +11,7 @@ Hamster is time tracking for individuals. It helps you to keep track of how much
 
 ### Screenshots
 <img src="https://github.com/projecthamster/hamster/blob/master/screenshot.png" width="500">
-<img src="http://github.com/projecthamster/hamster/blob/master/data/screenshots/editor.png" width="450">
+<img src="https://github.com/projecthamster/hamster/blob/master/data/screenshots/editor.png" width="450">
 <img src="https://github.com/projecthamster/hamster/blob/master/data/screenshots/overview2.png" width="500">
 
 
