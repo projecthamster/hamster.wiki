@@ -1,5 +1,3 @@
-# Hamster versioning
-
 It is good practice to report the Hamster version when filing an issue. For installed Hamster you can get this from the command line as `[/path/to/]hamster version`. For an uninstalled clone of the hamster repo use `[/path/to/hamster-clone/]src/hamster-cli.py version`. You may need to issue `pkill -ef hamster*.service` to kill active dbus services before the previous commands.
 
 See [PR #738](https://github.com/projecthamster/hamster/pull/738) for changes in version handling from 3.0.3 on.
